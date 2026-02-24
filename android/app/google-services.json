@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "4015442296",
+    "project_id": "ff-sai16",
+    "storage_bucket": "ff-sai16.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4015442296:android:bf321754bf82898f57e08d",
+        "android_client_info": {
+          "package_name": "com.example.example_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ScsLoOVABuNqThXCUM6AXZbULmkq0d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4015442296:android:8e45c2d44c2d87f357e08d",
+        "android_client_info": {
+          "package_name": "com.example.exfireb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ScsLoOVABuNqThXCUM6AXZbULmkq0d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4015442296:android:315ea98919f7633857e08d",
+        "android_client_info": {
+          "package_name": "com.exapmle.exfire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ScsLoOVABuNqThXCUM6AXZbULmkq0d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4015442296:android:8734e9a4c75166b157e08d",
+        "android_client_info": {
+          "package_name": "com.man.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ScsLoOVABuNqThXCUM6AXZbULmkq0d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4015442296:android:323989f2b0a027c557e08d",
+        "android_client_info": {
+          "package_name": "com.sai.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ScsLoOVABuNqThXCUM6AXZbULmkq0d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
